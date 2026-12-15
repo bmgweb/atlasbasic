@@ -1,0 +1,1718 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Handout 7b: Getting Access (Step-by-Step Walkthroughs) · The 2027 Agency Atlas</title><link rel="stylesheet" href="./fonts.css"><style>
+
+/* The 2027 Agency Atlas: book styles. Colors and fonts match serialprogressseeker.com/atlas */
+
+:root{
+
+  --navy:#0375B4; --navy-deep:#025E91; --green:#007849; --yellow:#FFCE00; --yellow-dark:#E6B800;
+
+  --line:#E2BE2A; --cream:#FFF6D1; --ink:#262228; --muted:#5A5560; --rule:#ECE8EE; --white:#fff;
+
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
+
+  --side:clamp(270px,22vw,330px); --measure:46rem;
+
+}
+
+*{box-sizing:border-box}
+
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--sans);font-size:clamp(17px,.3vw + 14px,19px);line-height:1.72;-webkit-font-smoothing:antialiased}
+
+img{max-width:100%;display:block}
+
+a{color:var(--navy)}
+
+h1,h2,h3,h4{font-family:var(--serif);color:var(--navy);font-weight:600;line-height:1.18;margin:0}
+
+
+
+/* map lines used on every navy surface */
+
+.topo{background-color:var(--navy);background-image:url("./2c015f8f8358e5941f5c.svg");background-size:600px 400px}
+
+
+
+/* ---------- shell ---------- */
+
+.bk-shell{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:100vh}
+
+.bk-side{position:sticky;top:0;height:100vh;overflow-y:auto;color:#fff;padding:26px 20px 40px}
+
+.bk-brand{display:block;text-decoration:none;color:#fff;padding-bottom:20px;margin-bottom:6px;border-bottom:1px solid rgba(255,255,255,.18)}
+
+.bk-brand img{height:44px;width:auto;margin-bottom:16px}
+
+.bk-brand b{display:block;font:600 22px/1.15 var(--serif)}
+
+.bk-brand b em{font-style:italic;color:var(--yellow)}
+
+.bk-brand .tier{display:inline-block;margin-top:10px;background:var(--yellow);color:var(--ink);font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+
+.bk-g{font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#FFE680;margin:24px 0 8px}
+
+.bk-side ul{list-style:none;margin:0;padding:0}
+
+.bk-side li{margin:0}
+
+.bk-side a.p{display:block;text-decoration:none;color:#DDEBF6;font:500 14px/1.35 var(--sans);padding:8px 10px;border-radius:6px}
+
+.bk-side a.p .l{display:block;font:700 10.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:4px}
+
+.bk-side a.p:hover{background:rgba(255,255,255,.08);color:#fff}
+
+.bk-side li.cur>a.p{background:rgba(255,206,0,.16);color:#fff;font-weight:600;box-shadow:inset 3px 0 0 var(--yellow)}
+
+.bk-chs{margin:4px 0 8px 10px;border-left:1px dashed rgba(255,255,255,.25);padding-left:10px}
+
+.bk-chs a{display:block;text-decoration:none;color:#BFD8EC;font:400 13px/1.35 var(--sans);padding:5px 6px}
+
+.bk-chs a:hover,.bk-chs a.on{color:var(--yellow)}
+
+.bk-other{display:block;margin-top:26px;padding:12px 14px;border:1px solid rgba(255,206,0,.5);border-radius:8px;color:#FFE680;text-decoration:none;font:600 13px/1.4 var(--sans)}
+
+.bk-other:hover{background:rgba(255,206,0,.1)}
+
+
+
+.bk-main{min-width:0}
+
+.bk-top{display:none}
+
+.wrap{max-width:var(--measure);margin:0 auto;padding:56px 28px 120px}
+
+
+
+/* ---------- part header ---------- */
+
+.part-head{position:relative;overflow:hidden;color:#fff;padding:64px 28px 56px}
+
+.part-head .in{position:relative;max-width:var(--measure);margin:0 auto}
+
+.part-head .tag{font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--yellow)}
+
+.part-head h1{color:#fff;font-size:clamp(36px,4.6vw,56px);margin:16px 0 14px;letter-spacing:-.01em}
+
+.part-head p{color:#E6F0F8;font-size:20px;margin:0;max-width:40rem}
+
+.part-head .num{position:absolute;right:-10px;bottom:-60px;font:700 280px/1 var(--serif);color:transparent;-webkit-text-stroke:2px rgba(255,206,0,.28);pointer-events:none}
+
+
+
+/* ---------- reading ---------- */
+
+main p{margin:0 0 1.05em}
+
+main ul,main ol{margin:0 0 1.2em;padding-left:1.3em}
+
+main li{margin:.35em 0}
+
+main ul li::marker{color:var(--yellow-dark)}
+
+main strong{color:var(--ink)}
+
+section.ch{padding-top:44px;margin-top:44px;border-top:1px solid var(--rule)}
+
+section.ch:first-of-type{border-top:0;margin-top:0;padding-top:0}
+
+.ch-n{font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--yellow-dark);margin-bottom:10px}
+
+main h2{font-size:clamp(28px,2.6vw,36px);margin-bottom:18px}
+
+main h3{font-size:23px;margin:30px 0 12px}
+
+main h4{font-size:19px;margin:24px 0 8px}
+
+.bigidea{display:grid;grid-template-columns:52px 1fr;gap:18px;background:var(--cream);border-left:4px solid var(--yellow);border-radius:10px;padding:24px 26px;margin:0 0 44px}
+
+.bigidea .ico{width:52px;height:52px;border-radius:10px;background:var(--navy);display:grid;place-items:center;color:#fff}
+
+.bigidea h3{margin:0 0 6px;font-size:20px}
+
+.bigidea p:last-child{margin:0}
+
+blockquote{margin:1.3em 0;padding:18px 22px;background:#F4F9FD;border-left:4px solid var(--navy);border-radius:8px;font-family:var(--serif);font-size:1.05em;color:var(--ink)}
+
+blockquote p:last-child{margin:0}
+
+table{width:100%;border-collapse:collapse;margin:1.2em 0 1.6em;font-size:.92em}
+
+th{background:var(--navy);color:#fff;text-align:left;font:600 .86em/1.3 var(--sans);letter-spacing:.02em;padding:11px 12px}
+
+td{padding:11px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+
+tr:nth-child(even) td{background:#FBFAF5}
+
+code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:#F2F0F4;padding:1px 6px;border-radius:4px}
+
+hr{border:0;border-top:1px dashed var(--line);margin:40px 0}
+
+li.cb{list-style:none;margin-left:-1.3em;padding-left:1.9em;position:relative}
+
+li.cb::before{content:"";position:absolute;left:0;top:.32em;width:1.05em;height:1.05em;border:2px solid var(--navy);border-radius:4px;background:#fff}
+
+
+
+/* editor notes: visible while drafting, never printed */
+
+.ed{margin:1em 0;padding:10px 14px;border:1px dashed #E07A00;background:#FFF4E5;border-radius:8px;font:500 14px/1.5 var(--sans);color:#8A4B00}
+
+.ed::before{content:"EDITOR NOTE  ";font-weight:800;letter-spacing:.1em;font-size:11px}
+
+
+
+/* prev / next */
+
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:70px}
+
+.pn a{display:block;border:1px solid var(--line);border-radius:10px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+
+.pn a:hover{border-color:var(--navy);background:#F4F9FD}
+
+.pn small{display:block;font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+
+.pn b{font:600 18px/1.25 var(--serif);color:var(--navy)}
+
+.pn .nx{text-align:right;grid-column:2}
+
+
+
+/* ---------- cover / contents page ---------- */
+
+.cover{position:relative;overflow:hidden;color:#fff;padding:70px 28px 80px}
+
+.cover .in{position:relative;max-width:980px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+
+.cover .chip{display:inline-flex;gap:10px;align-items:center;background:rgba(255,206,0,.14);border:1px solid rgba(255,206,0,.5);color:#FFE680;font:700 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:9px 14px;border-radius:999px}
+
+.cover h1{color:#fff;font-size:clamp(40px,5.2vw,64px);margin:18px 0 16px;letter-spacing:-.01em}
+
+.cover h1 em{font-style:italic;color:var(--yellow)}
+
+.cover p{color:#E6F0F8;font-size:20px;margin:0 0 12px}
+
+.cover img{border-radius:14px;box-shadow:0 24px 60px -20px rgba(0,0,0,.45)}
+
+.cover .in.solo{display:block;max-width:560px}
+
+.cover .big{position:absolute;left:50%;transform:translateX(-50%);bottom:-70px;font:700 min(34vw,420px)/.8 var(--serif);color:transparent;-webkit-text-stroke:2px rgba(255,206,0,.22);pointer-events:none}
+
+.toc{max-width:980px;margin:0 auto;padding:64px 28px 110px}
+
+.toc .lbl{display:flex;align-items:center;gap:14px;margin:0 0 20px}
+
+.toc .lbl h2{font-size:26px}
+
+.toc .lbl .rule{flex:1;height:1px;background:var(--line)}
+
+.parts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:52px}
+
+.parts a{display:block;position:relative;background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px 24px 24px 92px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+
+.parts a:hover{transform:translateY(-2px);box-shadow:0 14px 30px -18px rgba(3,117,180,.5)}
+
+.parts .n{position:absolute;left:22px;top:22px;width:50px;height:50px;border-radius:9px;background:var(--navy);color:#fff;font:700 20px/1 var(--serif);display:grid;place-items:center}
+
+.parts .adv .n{background:var(--yellow);color:var(--ink)}
+
+.parts h4{font-size:20px;margin:0 0 6px}
+
+.parts p{margin:0;font-size:15.5px;color:var(--muted);line-height:1.55}
+
+.tools{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+
+.tools a{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--rule);border-radius:8px;text-decoration:none;color:var(--ink);font:600 14.5px/1.3 var(--sans);background:#FCFBF7}
+
+.tools a:hover{border-color:var(--navy)}
+
+.tools .k{flex:none;width:34px;height:34px;border-radius:7px;background:var(--cream);border:1px solid var(--line);display:grid;place-items:center;font:700 12px/1 var(--sans);color:var(--navy)}
+
+
+
+/* ---------- handout pages ---------- */
+
+.handout .wrap{max-width:52rem}
+
+.print-btn{display:inline-block;margin:0 0 30px;background:var(--yellow);color:var(--ink);border:0;font:700 14px/1 var(--sans);padding:12px 18px;border-radius:6px;cursor:pointer}
+
+.print-btn:hover{background:var(--yellow-dark)}
+
+.onepager{border:1px solid var(--rule);border-radius:12px;padding:34px 36px;margin:0 0 30px;background:#fff}
+
+.onepager>h2:first-child{margin-top:0}
+
+
+
+/* ---------- mobile ---------- */
+
+@media (max-width:900px){
+
+  .bk-shell{grid-template-columns:1fr}
+
+  .bk-side{position:fixed;inset:0 auto 0 0;width:min(86vw,330px);z-index:30;transform:translateX(-100%);transition:transform .25s}
+
+  body.nav-open .bk-side{transform:none}
+
+  .bk-scrim{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:20;display:none}
+
+  body.nav-open .bk-scrim{display:block}
+
+  .bk-top{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;padding:12px 18px;color:#fff}
+
+  .bk-top a{color:#fff;text-decoration:none;font:600 16px/1 var(--serif)}
+
+  .bk-top button{background:var(--yellow);border:0;border-radius:6px;font:700 13px/1 var(--sans);padding:9px 12px;color:var(--ink)}
+
+  .cover .in{grid-template-columns:1fr}
+
+  .parts,.tools{grid-template-columns:1fr}
+
+  .part-head .num{font-size:180px}
+
+}
+
+
+
+/* ---------- print: handouts become clean one-page PDFs ---------- */
+
+@media print{
+
+  @page{margin:14mm}
+
+  body{font-size:11.5pt}
+
+  .bk-side,.bk-top,.bk-scrim,.pn,.print-btn,.ed{display:none!important}
+
+  .bk-shell{display:block}
+
+  .part-head{padding:22px 0 18px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+  .part-head .num{display:none}
+
+  .wrap{padding:18px 0 0;max-width:none}
+
+  .onepager{border:0;padding:0;margin:0;break-after:page}
+
+  th,.bigidea,tr:nth-child(even) td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+  a{color:inherit;text-decoration:none}
+
+}
+
+
+
+/* ---------- generators + calculator ---------- */
+
+.gen-page .wrap{max-width:1180px}
+
+.gen-intro{max-width:46rem;color:var(--muted);margin-bottom:28px}
+
+.gen-grid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:32px;align-items:start}
+
+.gen-form{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow-y:auto;overflow-x:hidden;padding-right:6px;min-width:0}
+
+.gf{min-width:0;border:1px solid var(--line);border-radius:10px;padding:18px 18px 10px;margin:0 0 18px;background:#FDFCF7}
+
+.gf legend{font:600 17px/1.2 var(--serif);color:var(--navy);padding:0 6px}
+
+.gf legend small{display:block;font:500 11.5px/1.3 var(--sans);color:var(--muted);margin-top:3px}
+
+.gf label{display:block;font:600 12.5px/1.3 var(--sans);color:var(--ink);margin:0 0 12px;position:relative}
+
+.gf input[type=text],.gf input[type=email],.gf input[type=number],.gf input[type=date],.gf select,.row-pk input{display:block;width:100%;margin-top:5px;font:400 15px/1.3 var(--sans);padding:9px 10px;border:1px solid #D9D4DC;border-radius:6px;background:#fff;color:var(--ink)}
+
+.gf input:focus,.gf select:focus{outline:2px solid var(--navy);outline-offset:0;border-color:var(--navy)}
+
+.gf input[type=color]{display:block;margin-top:5px;width:100%;height:38px;border:1px solid #D9D4DC;border-radius:6px;padding:2px;background:#fff}
+
+.gf input[type=file]{display:block;margin-top:5px;font:400 13px var(--sans);max-width:100%}
+
+.gf .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}
+
+.gf .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+
+.row-pk{display:grid;grid-template-columns:1fr 92px;gap:8px;margin-bottom:8px}
+
+.row-pk input{margin-top:0}
+
+.gf .sub{font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--yellow-dark);margin:6px 0 10px}
+
+.gf label.ck{display:flex;gap:9px;align-items:flex-start;font-weight:500;font-size:14px;margin-bottom:9px}
+
+.gf label.ck input{margin-top:3px;accent-color:var(--navy)}
+
+.radios{margin-bottom:8px}
+
+.linkbtn{background:none;border:0;color:var(--navy);font:600 13px var(--sans);text-decoration:underline;cursor:pointer;padding:0 0 14px}
+
+.gen-warn{background:#FFF4E5;color:#8A4B00;font:500 13px/1.4 var(--sans);padding:8px 10px;border-radius:6px}
+
+.gen-out .print-btn{margin-bottom:16px}
+
+
+
+/* the generated document */
+
+.doc{--b:#0375B4;--a:#FFCE00;background:#fff;border:1px solid var(--rule);border-radius:4px;box-shadow:0 18px 50px -24px rgba(0,0,0,.3);padding:44px 48px;font-family:var(--sans);font-size:14.5px;line-height:1.55;color:#262228;aspect-ratio:8.5/11;overflow:hidden}
+
+.doc.agr{aspect-ratio:auto;overflow:visible;font-size:13.5px}
+
+.d-head{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:4px solid var(--a);padding-bottom:16px;margin-bottom:22px}
+
+.d-logo{max-height:64px;max-width:230px;width:auto}
+
+.d-name{font:700 26px/1.1 var(--serif);color:var(--b)}
+
+.d-tag{font:700 12px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--b);text-align:right;max-width:260px}
+
+.d-hero{background:var(--b);color:#fff;border-radius:10px;padding:20px 24px;margin-bottom:22px}
+
+.d-hero h2{color:#fff;font-size:26px;margin:4px 0 6px}
+
+.d-hero p{margin:0;opacity:.92}
+
+.d-eyebrow{font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--a)}
+
+.d-h{font-size:18px;color:var(--b);margin:0 0 10px}
+
+.doc .d-table{font-size:13px;margin:0 0 22px}
+
+.doc .d-table th{background:#fff;color:var(--b);border-bottom:2px solid var(--b);font:600 12.5px/1.25 var(--serif);text-align:center;padding:8px 6px}
+
+.doc .d-table th.hot{background:var(--b);color:#fff;border-radius:6px 6px 0 0}
+
+.doc .d-table td{text-align:center;padding:7px 6px;background:#fff!important}
+
+.doc .d-table td:first-child{text-align:left;font-weight:500}
+
+.doc .d-table td.hot{background:color-mix(in srgb,var(--a) 14%,#fff)!important}
+
+.doc .d-table .yes{color:var(--b);font-weight:700}
+
+.doc .d-table .no{color:#C9C3CC}
+
+.doc .d-table tr.price td{font:700 18px/1.2 var(--serif);color:var(--b);border-top:2px solid var(--b)}
+
+.doc .d-table tr.saves td{font-size:12px;color:#5A5560}
+
+.d-svcs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:20px}
+
+.d-svcs div{border:1px solid #E8E4EA;border-top:3px solid var(--a);border-radius:6px;padding:12px}
+
+.d-svcs b{display:block;font:600 14px/1.25 var(--serif);color:var(--b)}
+
+.d-svcs span{display:block;font-size:11.5px;color:#5A5560;margin:2px 0 6px}
+
+.d-svcs p{margin:0;font-size:12.5px;line-height:1.45}
+
+.d-foot{border-top:1px solid #E8E4EA;padding-top:12px;font-size:12px;color:#5A5560;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.d-foot b{color:var(--b)}
+
+.doc.agr h4{font:600 15px/1.3 var(--serif);color:var(--b);margin:16px 0 4px}
+
+.doc.agr p{margin:0 0 6px}
+
+.doc.agr ul{margin:4px 0 6px;padding-left:20px}
+
+.doc.agr .lead{font-size:14.5px;margin-bottom:10px}
+
+.doc .fill{background:color-mix(in srgb,var(--a) 30%,#fff);padding:0 6px;border-radius:3px;color:#5A5560;font-style:italic}
+
+.sigs{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:30px 0 18px}
+
+.sigs span{display:block;font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--b);margin-bottom:6px}
+
+.sigs b{display:block;min-height:20px}
+
+.sigs i{display:block;font-style:normal;font-size:11px;color:#8A858F;border-top:1px solid #9A959F;padding-top:3px;margin-top:30px}
+
+
+
+/* calculator */
+
+.calc{display:grid;grid-template-columns:320px minmax(0,1fr);gap:32px;align-items:start}
+
+.calc .pre{position:absolute;left:11px;bottom:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+.calc label:has(.pre) input{padding-left:22px}
+
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 14px}
+
+.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;font:600 12px var(--sans);padding:6px 10px;cursor:pointer;color:var(--navy)}
+
+.chips button:hover{background:var(--cream)}
+
+.hint{font:400 12.5px/1.45 var(--sans);color:var(--muted);margin:0 0 10px}
+
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px}
+
+.kpi{background:var(--navy);color:#fff;border-radius:12px;padding:18px 20px;background-image:url("./2c015f8f8358e5941f5c.svg");background-size:600px 400px}
+
+.kpi small{display:block;font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#FFE680}
+
+.kpi b{display:block;font:700 34px/1.1 var(--serif);margin:8px 0 4px}
+
+.kpi span{font-size:13.5px;color:#D6E7F4}
+
+.bars-wrap{border:1px solid var(--line);border-radius:12px;padding:16px 18px 10px;margin-bottom:22px;background:#fff}
+
+.bars-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;margin-bottom:10px}
+
+.bars-head b{font:600 16px var(--serif);color:var(--navy)}
+
+.bars-head span{color:var(--muted);font-size:12.5px}
+
+.bars{position:relative;display:flex;align-items:flex-end;gap:4px;height:220px;padding-bottom:22px}
+
+.bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
+
+.bar i{display:block;width:100%;background:#BFD8EC;border-radius:4px 4px 0 0;max-height:86%}
+
+.bar.on i{background:var(--navy)}
+
+.bar span{position:absolute;bottom:-20px;font:500 10.5px var(--sans);color:var(--muted)}
+
+.goal-line{position:absolute;left:0;right:0;border-top:2px dashed var(--yellow-dark);pointer-events:none}
+
+.goal-line em{position:absolute;right:0;top:-20px;font:700 11px var(--sans);font-style:normal;color:var(--yellow-dark);background:#fff;padding:0 4px}
+
+.costs h3{margin:0 0 6px;font-size:20px}
+
+.costs table{margin-top:6px}
+
+.costs td:last-child{text-align:right;font-weight:600}
+
+.costs tr.tot td{font:700 17px var(--serif);color:var(--navy);border-top:2px solid var(--navy)}
+
+
+
+@media (max-width:1000px){.gen-grid,.calc{grid-template-columns:1fr}.gen-form{position:static;max-height:none}.d-svcs{grid-template-columns:1fr}.doc{padding:28px;aspect-ratio:auto}}
+
+@media print{
+
+  .gen-page .part-head,.gen-page .gen-form,.gen-page .gen-intro{display:none!important}
+
+  .gen-grid,.calc{display:block}
+
+  .doc{border:0;box-shadow:none;padding:0;aspect-ratio:auto;overflow:visible;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+  .kpi,.bar i,.d-hero,.d-table th.hot,.d-table td.hot{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+}
+
+
+
+/* more makers */
+
+.kit-btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+
+.kit-btns .print-btn{margin:0}
+
+.print-btn.alt{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+
+.print-btn.alt:hover{background:#F4F9FD}
+
+.kit-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+
+.kit-tabs button{border:1px solid var(--line);background:#fff;border-radius:999px;font:600 12.5px var(--sans);padding:7px 12px;cursor:pointer;color:var(--ink)}
+
+.kit-tabs button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+
+.doc.kit{display:none}
+
+.doc.kit.cur{display:block}
+
+.doc ul,.doc ol{margin:4px 0 10px;padding-left:20px}
+
+.doc h4{font:600 16px/1.3 var(--serif);color:var(--b);margin:16px 0 6px}
+
+.doc .saveline{margin-top:16px;padding:10px 14px;border-radius:8px;background:color-mix(in srgb,var(--a) 20%,#fff)}
+
+.doc .quote{font:italic 600 17px/1.4 var(--serif);color:var(--b);margin:0 0 8px}
+
+.doc .pages{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+
+.doc .pages span{border:1px solid color-mix(in srgb,var(--b) 35%,#fff);color:var(--b);border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:600}
+
+.doc .sample{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border:2px dashed var(--b);border-radius:10px;padding:12px 16px;margin:14px 0}
+
+.doc .sample a,.doc .cta a{color:var(--b);font-weight:700;word-break:break-all}
+
+.doc .invest{display:flex;align-items:center;gap:18px;margin:6px 0 8px}
+
+.doc .invest div:not(.or){border:2px solid var(--b);border-radius:10px;padding:10px 18px;text-align:center}
+
+.doc .invest b{display:block;font:700 24px/1.1 var(--serif);color:var(--b)}
+
+.doc .invest span{font-size:12px;color:#5A5560}
+
+.doc .invest .or{font:italic 600 15px var(--serif);color:#8A858F}
+
+.doc .cta{background:var(--b);color:#fff;border-radius:10px;padding:14px 18px;margin:16px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+
+.doc .cta a{color:var(--a)}
+
+.doc .cta .fill{font-style:italic}
+
+.mail{border:1px solid var(--rule);border-radius:10px;overflow:hidden;box-shadow:0 18px 50px -24px rgba(0,0,0,.3)}
+
+.mail-subj{background:#F6F5F8;border-bottom:1px solid var(--rule);padding:10px 16px;font-size:14px}
+
+.mail-subj span{color:var(--muted);margin-right:10px}
+
+.doc.mail-body{border:0;box-shadow:none;border-radius:0;aspect-ratio:auto;overflow:visible}
+
+@media print{
+
+  body.print-all .doc.kit{display:block;break-after:page}
+
+  .doc.kit{break-inside:avoid}
+
+  .kit-tabs,.kit-btns{display:none!important}
+
+  .doc .d-hero,.doc .cta,.doc .saveline{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+
+}
+
+
+
+/* walkthrough links (W1–W9) */
+
+a.wlink{color:var(--navy,#0375B4);font-weight:700;text-decoration:none;border-bottom:2px solid #FFCE00;white-space:nowrap}
+
+a.wlink:hover{background:#FFF6CC}
+
+[id^="w"]{scroll-margin-top:24px}
+
+@media print{a.wlink{border:0;color:inherit}}
+
+
+
+a.wlink[target]::after{content:" \2197";font-size:.8em}
+
+
+
+/* ---------- My Agency Info + copy-ready emails ---------- */
+
+.bk-me{display:block;margin:14px 14px 4px;padding:10px 12px;border-radius:10px;background:#FFCE00;color:#262228;text-decoration:none}
+
+.bk-me b{display:block;font-size:14px}.bk-me small{display:block;font-size:11.5px;opacity:.8;line-height:1.3;margin-top:2px}
+
+.bk-me.cur,.bk-me:hover{background:#fff}
+
+.gf-more{margin-top:10px;border-top:1px solid #e5e7eb;padding-top:10px}
+
+.gf-more summary{cursor:pointer;font-weight:600;color:#0375B4;font-size:14px;margin-bottom:8px}
+
+.me-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+
+.me-side{background:#FFF8D9;border:1px solid #F3DE85;border-radius:14px;padding:18px 20px;position:sticky;top:20px}
+
+.me-side h3{margin-top:0}.me-note{font-size:13.5px;color:#555}
+
+@media (max-width:1000px){.me-grid{grid-template-columns:1fr}.me-side{position:static}}
+
+span.ag{background:#E8F3FB;color:#03558A;border-radius:4px;padding:0 3px;font-weight:600}
+
+span.ag.ag-empty{background:#FFF1B3;color:#6B5600}
+
+.mc{border:2px solid #0375B4;border-radius:14px;margin:18px 0 26px;overflow:hidden;background:#fff}
+
+.mc-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:#0375B4;color:#fff;padding:10px 14px}
+
+.mc-lbl{font-size:14px;letter-spacing:.02em}
+
+.mc-to{display:flex;gap:8px;flex-wrap:wrap}
+
+.mc-to input{border:0;border-radius:6px;padding:6px 9px;font:inherit;font-size:13.5px;width:150px}
+
+.mc-subj{display:flex;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid #e5e7eb;background:#F7FAFC}
+
+.mc-subj span{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#667}.mc-s{flex:1}
+
+.mc-body{padding:6px 16px 4px}
+
+.mc-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:10px 14px;border-top:1px solid #e5e7eb;background:#F7FAFC}
+
+.mc button{background:#FFCE00;color:#262228;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+
+.mc button:hover{background:#E6B800}.mc-subj button{background:#fff;border:1px solid #cfd8e3;font-size:13px;padding:6px 10px}
+
+.mc-edit{font-size:13px;color:#0375B4}
+
+@media print{.mc-to,.mc button,.mc-edit,.bk-me{display:none}.mc{border:1px solid #999}}
+
+
+
+/* skill download button inside the install steps */
+
+a.dl-btn{display:inline-block;margin:6px 0 4px;background:#FFCE00;color:#262228;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:8px}
+
+a.dl-btn:hover{background:#E6B800}
+
+
+
+/* skill pages: 4 bands */
+
+.sk-sec{position:relative;border-radius:16px;padding:26px 30px 24px;margin:0 0 20px;border:0}
+
+.sk-0{background:#fff;box-shadow:0 1px 0 #e6e9ee,0 6px 24px rgba(3,117,180,.07)}
+
+.sk-1{background:#EEF6FB}
+
+.sk-2{background:linear-gradient(135deg,#0375B4,#025a8c);color:#fff}
+
+.sk-3{background:#FFF7D6}
+
+.sk-lab{display:flex;align-items:center;gap:10px;font:800 .72rem/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#0375B4;margin-bottom:10px}
+
+.sk-2 .sk-lab{color:#FFCE00}
+
+.sk-n{position:static;width:28px;height:28px;border-radius:50%;background:#FFCE00;color:#262228;font:800 .85rem/1 Inter,sans-serif;display:inline-flex;align-items:center;justify-content:center;letter-spacing:0}
+
+.sk-2 .sk-n{background:#fff;color:#0375B4}
+
+.sk-sec h4{margin:0 0 12px;font:800 1.55rem/1.2 Inter,sans-serif;color:#262228;letter-spacing:-.01em}
+
+.sk-2 h4{color:#fff}
+
+.sk-sec p{font-size:1.06rem;line-height:1.65}
+
+.sk-0 p{margin:0}
+
+/* numbered steps */
+
+ol.sk-steps{list-style:none;counter-reset:sk;margin:4px 0 0;padding:0}
+
+ol.sk-steps li{counter-increment:sk;position:relative;padding:12px 14px 12px 56px;margin:0 0 8px;background:#fff;border-radius:10px;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+
+ol.sk-steps li::before{content:counter(sk);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:#0375B4;color:#fff;font:800 .85rem/28px Inter,sans-serif;text-align:center}
+
+/* install button */
+
+a.sk-dl{display:inline-flex;align-items:center;gap:14px;background:#FFCE00;color:#262228;text-decoration:none;padding:16px 26px 16px 20px;border-radius:14px;box-shadow:0 6px 0 #E6B800,0 10px 24px rgba(0,0,0,.25);transition:transform .12s,box-shadow .12s;margin:4px 0 6px}
+
+a.sk-dl:hover{transform:translateY(-2px);box-shadow:0 8px 0 #E6B800,0 14px 28px rgba(0,0,0,.28)}
+
+a.sk-dl:active{transform:translateY(4px);box-shadow:0 2px 0 #E6B800,0 4px 10px rgba(0,0,0,.2)}
+
+a.sk-dl span{display:flex;flex-direction:column;line-height:1.2}
+
+a.sk-dl b{font:800 1.15rem/1.2 Inter,sans-serif}
+
+a.sk-dl small{font:600 .78rem/1.3 Inter,sans-serif;opacity:.75;margin-top:2px}
+
+.sk-how{font-size:.95rem!important;color:#d9ecf7;margin:16px 0 0!important}
+
+.sk-how b{color:#fff}
+
+/* prompt */
+
+.sk-prompt{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid #FFCE00;border-radius:12px;padding:16px 18px;margin:4px 0 12px;box-shadow:0 4px 14px rgba(230,184,0,.18)}
+
+.sk-q{flex:1;font:700 1.08rem/1.45 Inter,sans-serif;color:#262228}
+
+.sk-q p{margin:0}
+
+.sk-copy{background:#0375B4;color:#fff;border:0;border-radius:10px;padding:11px 16px;font:800 .9rem/1 Inter,sans-serif;cursor:pointer;white-space:nowrap;box-shadow:0 3px 0 #025a8c}
+
+.sk-copy:hover{background:#0469a1}
+
+.sk-copy:active{transform:translateY(2px);box-shadow:0 1px 0 #025a8c}
+
+.sk-3 > p{margin:0;color:#5a4a00}
+
+@media (max-width:640px){.sk-sec{padding:22px 18px}.sk-prompt{flex-direction:column;align-items:stretch}a.sk-dl{width:100%}}
+
+@media print{.sk-copy{display:none}.sk-2{background:#fff;color:#262228;border:2px solid #0375B4}.sk-2 h4{color:#262228}}
+
+
+
+/* copy-ready AI prompt card (shares the email card look) */
+
+.mc.pc .mc-top{align-items:center}
+
+.pc-hint{font:600 .8rem/1.3 Inter,sans-serif;color:rgba(255,255,255,.85)}
+
+
+
+/* checklist tables with package columns */
+
+table.cktab th.ck, table.cktab td.ck{text-align:center;width:1%;padding-left:8px;padding-right:8px;font-size:.82rem}
+
+table.cktab td.ck{font-size:1.05rem;color:#0375B4;font-weight:700}
+
+table.cktab td:first-child{white-space:nowrap}
+
+
+
+/* tabs (Handout 6: one tab per package) */
+
+.tabs{margin:8px 0 24px}
+
+.tb-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:0;border-bottom:3px solid #0375B4}
+
+.tb{font:800 .95rem/1 Inter,sans-serif;padding:13px 18px;border:2px solid #d6e4ee;border-bottom:0;border-radius:10px 10px 0 0;background:#f2f7fb;color:#0375B4;cursor:pointer;margin-bottom:-3px}
+
+.tb:hover{background:#e3eff8}
+
+.tb.on{background:#0375B4;color:#fff;border-color:#0375B4}
+
+.tp{display:none;background:#fff;border:2px solid #d6e4ee;border-top:0;border-radius:0 0 14px 14px;padding:6px 26px 18px}
+
+.tp.on{display:block}
+
+.tp-h{display:none}
+
+.tp h4,.tp h5{margin:22px 0 8px;padding:6px 12px;background:#FFF7D6;border-left:4px solid #FFCE00;border-radius:6px;font:800 1rem/1.3 Inter,sans-serif;color:#262228}
+
+@media print{.tb-row{display:none}.tp{display:block;border:0;padding:0;page-break-before:always}.tp:first-of-type{page-break-before:auto}.tp-h{display:block}}
+
+a.nt::after{content:" ↗";font-size:.8em}
+
+.vid{position:relative;padding-top:56.25%;margin:18px 0 28px;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 8px 24px rgba(3,117,180,.18)}
+
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+@media print{.vid{display:none}}
+
+.gf .logo-row{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+
+.gf .logo-row label{width:100%}
+
+.gf .logo-row input[type=file]{max-width:100%;min-width:0}
+
+.gf .logo-row .linkbtn{padding:0 0 12px}
+
+/* Part 7a-7d: service pages nested under Part 7 */
+
+.bk-side li.sub{margin-left:14px;border-left:2px solid rgba(255,255,255,.18)}
+
+.bk-side li.sub .l{color:#FFCE00}
+
+.toc .parts a.sub{border-style:dashed}
+
+/* sample review card */
+
+.rcard{margin:28px 0}
+
+.rc-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+@media(max-width:700px){.rc-pair{grid-template-columns:1fr}}
+
+.rc-lab{font:700 11px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#E6B800;margin-bottom:8px}
+
+.rc{aspect-ratio:3.5/2;border-radius:12px;box-shadow:0 10px 28px rgba(38,34,40,.18),0 1px 3px rgba(38,34,40,.12);padding:18px 20px;box-sizing:border-box;display:flex;align-items:center}
+
+.rc-front{background:#1F4E3D;color:#F7F1E3;flex-direction:column;justify-content:center;text-align:center;gap:6px}
+
+.rc-logo{width:46px;height:46px}
+
+.rc-front .rc-logo circle{fill:#F7F1E3}.rc-front .rc-logo path:first-of-type{stroke:#1F4E3D}.rc-front .rc-logo path{stroke:#1F4E3D}
+
+.rc-name{font:700 19px/1.1 Fraunces,serif;letter-spacing:.01em}
+
+.rc-msg{font:500 11.5px/1.45 Inter,sans-serif;margin:2px 0 0;max-width:30ch;color:#F2E9D6}
+
+.rc-back{background:#F7F1E3;color:#1F4E3D;gap:16px}
+
+.rc-qr{width:42%;max-width:130px;background:#fff;padding:8px;border-radius:8px;box-sizing:border-box;image-rendering:pixelated}
+
+.rc-stars{color:#F2C14E;font-size:16px;letter-spacing:2px}
+
+.rc-cta{font:700 17px/1.15 Fraunces,serif;margin:4px 0 8px}
+
+.rc-url{font:600 11.5px/1 Inter,sans-serif;color:#1F4E3D;opacity:.8}
+
+.rcard figcaption{font-size:13px;color:#6b6570;margin-top:12px}
+
+@media print{.rc{box-shadow:none;border:1px solid #ccc}}
+
+
+
+/* ---------- The Atlas in 9 Slides (basic/overview.html) ---------- */
+
+.ov-bar{display:flex;gap:24px;align-items:center;justify-content:space-between;background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:34px}
+
+.ov-bar p{margin:0;font-size:16px;line-height:1.5}
+
+.ov-go{flex:none;display:inline-flex;gap:8px;align-items:center;background:var(--navy);color:#fff;border:0;border-radius:999px;font:700 16px/1 var(--sans);padding:14px 22px;cursor:pointer}
+
+.ov-go:hover{background:var(--navy-deep)}
+
+.ov-deck{display:grid;gap:30px}
+
+.ov-f{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:14px;box-shadow:0 10px 30px rgba(3,40,70,.16);background:#fff}
+
+.sl{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;padding:70px 90px;background:#fff;color:var(--ink);font-family:var(--sans);line-height:1.3;overflow:hidden}
+
+.sl::after{content:attr(data-n);position:absolute;right:34px;bottom:24px;font:700 18px/1 var(--sans);color:rgba(38,34,40,.3)}
+
+.sl.topo::after{color:rgba(255,255,255,.4)}
+
+.sl h1,.sl h2,.sl h3{font-family:var(--serif);margin:0}
+
+.sl h2{font-size:64px;color:var(--navy);line-height:1.08;margin:12px 0 44px;letter-spacing:-.01em}
+
+.sl h2 span{color:var(--ink)}
+
+.s-kick{font:700 18px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--yellow-dark)}
+
+.sl.topo .s-kick{color:var(--yellow)}
+
+.ov-wide .wrap{max-width:68rem}
+
+/* present mode */
+
+body.ov-present{overflow:hidden}
+
+body.ov-present .ov-deck{position:fixed;inset:0;z-index:1000;background:#0b1620;display:block}
+
+body.ov-present .ov-f{position:absolute;inset:0;width:auto;aspect-ratio:auto;border-radius:0;box-shadow:none;background:#0b1620;display:none}
+
+body.ov-present .ov-f.on{display:block}
+
+body.ov-present .sl{position:absolute;cursor:pointer}
+
+.ov-ctl{display:none}
+
+body.ov-present .ov-ctl{display:flex;position:fixed;z-index:1001;right:18px;bottom:16px;gap:6px;align-items:center;background:rgba(0,0,0,.55);border-radius:999px;padding:6px 10px;color:#fff;font:600 14px/1 var(--sans);opacity:.25;transition:opacity .2s}
+
+body.ov-present .ov-ctl:hover{opacity:1}
+
+.ov-ctl button{background:none;border:0;color:#fff;font:600 22px/1 var(--sans);padding:4px 10px;cursor:pointer}
+
+@media print{.ov-bar,.ov-ctl{display:none}.ov-f{break-inside:avoid;box-shadow:none;border:1px solid #ddd}}
+
+
+
+/* 1 intro */
+
+.s-intro,.s-big{color:#fff;display:flex;flex-direction:column;justify-content:center}
+
+.s-intro .s-logo{position:absolute;top:60px;left:90px;height:62px;width:auto}
+
+.s-intro h1{font-size:118px;color:#fff;line-height:1;margin:22px 0 18px;max-width:1000px}
+
+.s-intro h1 em,.s-big h1 em{color:var(--yellow);font-style:italic}
+
+.s-sub{font-size:34px;color:#E6F0F8;margin:0}
+
+.s-route{display:flex;align-items:center;gap:14px;margin-top:70px}
+
+.s-route span{background:rgba(255,255,255,.12);border:2px solid rgba(255,206,0,.6);border-radius:999px;padding:12px 22px;font:600 22px/1 var(--sans)}
+
+.s-route span:last-child{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+
+.s-route i{width:34px;border-top:3px dashed var(--yellow)}
+
+.s-compass{position:absolute;right:110px;top:150px;width:330px;height:330px}
+
+/* 2 website plus */
+
+.wp-flow{display:flex;align-items:center;gap:18px}
+
+.wp-site,.wp-money{flex:none;width:330px;text-align:center;display:flex;flex-direction:column;align-items:center}
+
+.wp-site svg{width:260px;margin-bottom:14px}
+
+.wp-site b,.wp-money b{font:600 34px/1.1 var(--serif);color:var(--navy)}
+
+.wp-site strong{font:700 64px/1 var(--serif);color:var(--ink);margin:6px 0}
+
+.wp-site small,.wp-money small{font-size:20px;color:var(--muted);line-height:1.35}
+
+.wp-tag{margin-top:16px;background:var(--yellow);color:var(--ink);font:700 18px/1 var(--sans);font-style:normal;padding:10px 16px;border-radius:999px}
+
+.wp-arrow{flex:none;width:120px;text-align:center;font:700 15px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+.wp-arrow svg{width:120px;height:40px}
+
+.wp-adds{flex:1;display:grid;gap:16px}
+
+.wp-add{display:flex;align-items:center;gap:16px;background:var(--cream);border:2px solid var(--line);border-radius:14px;padding:20px 22px}
+
+.wp-add .ic{font-size:34px}
+
+.wp-add b{flex:1;font:600 23px/1.2 var(--sans)}
+
+.wp-add i{font:700 24px/1 var(--serif);font-style:normal;color:var(--green)}
+
+.wp-money svg{width:170px;margin-bottom:14px}
+
+.wp-money small{margin-top:10px}
+
+.wp-money strong{color:var(--green)}
+
+/* 3 packages */
+
+.s-pk h2{margin-bottom:34px}
+
+.pk-row{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:end}
+
+.pk{position:relative;border:3px solid var(--rule);border-radius:18px;padding:28px 28px 26px;background:#fff}
+
+.pk.hot{border-color:var(--yellow);box-shadow:0 14px 34px rgba(230,184,0,.25)}
+
+.pk-flag{position:absolute;top:-20px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--yellow);font:700 16px/1 var(--sans);padding:10px 16px;border-radius:999px}
+
+.pk-stack{display:flex;flex-direction:column-reverse;gap:8px;margin-bottom:22px}
+
+.pk-stack .b{display:block;text-align:center;color:#fff;font:700 18px/1 var(--sans);padding:14px;border-radius:10px}
+
+.b.web{background:var(--navy)}.b.seo{background:var(--green)}.b.rev{background:var(--yellow-dark);color:var(--ink)}.b.soc{background:#262228}
+
+.pk h3{font-size:28px;color:var(--ink);line-height:1.15;min-height:64px}
+
+.pk-p{font:700 66px/1 var(--serif);color:var(--navy);margin:10px 0 8px}
+
+.pk-p small{font-size:26px;color:var(--muted)}
+
+.pk-save{font:700 19px/1 var(--sans);color:var(--green)}
+
+.pk-terms{display:flex;gap:14px;margin-top:30px}
+
+.pk-terms span{flex:1;text-align:center;background:var(--cream);border-radius:12px;padding:14px;font-size:19px}
+
+.pk-math{margin-top:16px;text-align:center;font-size:21px;color:var(--muted)}
+
+.pk-math b{color:var(--ink)}
+
+/* 4 who */
+
+.s-who h2{margin-bottom:30px}
+
+.who-grid{display:grid;grid-template-columns:520px 1fr;gap:70px;align-items:start}
+
+.who-map{position:relative}
+
+.who-map svg{width:520px;height:520px}
+
+.who-lbl{position:absolute;font:700 18px/1 var(--sans);background:#fff;border:2px solid var(--navy);color:var(--navy);padding:9px 14px;border-radius:999px;white-space:nowrap}
+
+.who-lbl.l1{left:50%;top:330px;transform:translateX(-50%);background:var(--navy);color:#fff}
+
+.who-lbl.l2{left:50%;bottom:-6px;transform:translateX(-50%);border-color:#A9A2AD;color:var(--muted)}
+
+.who-list h3{font-size:34px;color:var(--navy);margin-bottom:14px}
+
+.who-list h3.no{color:#B3261E;margin-top:26px}
+
+.who-list ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+
+.who-list li{font-size:24px;padding-left:40px;position:relative}
+
+.who-list .ck li::before{content:"✓";position:absolute;left:0;top:-2px;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;font:700 18px/28px var(--sans);text-align:center}
+
+.who-list .x li::before{content:"✕";position:absolute;left:0;top:-2px;width:28px;height:28px;border-radius:50%;background:#B3261E;color:#fff;font:700 16px/28px var(--sans);text-align:center}
+
+.who-niche{margin:30px 0 0;background:var(--cream);border-left:6px solid var(--yellow);padding:18px 22px;font-size:22px;border-radius:0 12px 12px 0}
+
+/* 5 map */
+
+.s-map{padding-top:56px}
+
+.s-map h2{margin-bottom:22px}
+
+.mp{text-align:center}
+
+.mp-q{display:inline-block;background:var(--navy);color:#fff;font:600 30px/1.2 var(--serif);padding:18px 34px;border-radius:14px}
+
+.mp-split{position:relative;height:70px}
+
+.mp-split svg,.mp-join svg{width:100%;height:100%;display:block}
+
+.mp-yes,.mp-no{position:absolute;top:24px;background:#fff;font:700 17px/1 var(--sans);padding:4px 10px;color:var(--ink)}
+
+.mp-yes{left:25%;transform:translateX(-120%)}
+
+.mp-no{left:75%;transform:translateX(8%);text-align:left;max-width:300px;line-height:1.2}
+
+.mp-paths{display:grid;grid-template-columns:1fr 1fr;gap:60px;text-align:left}
+
+.mp-path{border-radius:16px;padding:22px 26px;border:3px solid}
+
+.mp-path.p1{border-color:var(--navy);background:#EEF6FC}
+
+.mp-path.p2{border-color:var(--green);background:#EDF7F2}
+
+.mp-h{font:600 32px/1.1 var(--serif);margin-bottom:14px;color:var(--ink)}
+
+.mp-h span{display:inline-block;margin-right:12px;font:700 15px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--navy);padding:8px 12px;border-radius:999px;vertical-align:middle}
+
+.p2 .mp-h span{background:var(--green)}
+
+.mp-path ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+
+.mp-path li{display:flex;align-items:center;gap:14px;font-size:22px;background:#fff;border-radius:10px;padding:10px 14px}
+
+.mp-path li i{font-style:normal;font-size:26px}
+
+.mp-path li.em{background:var(--yellow);font-weight:700}
+
+.mp-join{height:50px}
+
+.mp-end{display:inline-flex;gap:18px;align-items:center;font:600 26px/1 var(--serif)}
+
+.mp-end b{background:var(--cream);border:2px solid var(--line);border-radius:12px;padding:14px 22px}
+
+.mp-end b:last-child{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* 6 build */
+
+.bd-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:20px}
+
+.bd{position:relative;background:var(--cream);border-radius:18px;padding:70px 22px 30px;text-align:center;display:flex;flex-direction:column;align-items:center}
+
+.bd:not(.last)::after{content:"";position:absolute;right:-22px;top:120px;border:11px solid transparent;border-left:14px solid var(--ink);transform:translateX(4px)}
+
+.bd .n{position:absolute;top:-24px;left:50%;transform:translateX(-50%);width:54px;height:54px;border-radius:50%;background:var(--navy);color:#fff;font:700 26px/54px var(--serif)}
+
+.bd svg{width:96px;height:96px;margin-bottom:22px}
+
+.bd b{font:600 27px/1.15 var(--serif);color:var(--ink);margin-bottom:10px}
+
+.bd small{font-size:19px;color:var(--muted);line-height:1.35}
+
+.bd.last{background:var(--navy)}
+
+.bd.last b{color:#fff}.bd.last small{color:#DDEBF6}.bd.last .n{background:var(--yellow);color:var(--ink)}
+
+.bd-quote{margin-top:46px;text-align:center;font:italic 600 36px/1.2 var(--serif);color:var(--navy)}
+
+.bd-quote b{color:var(--ink)}
+
+/* 7 + 9 big */
+
+.s-big{align-items:center;text-align:center}
+
+.s-big h1{font-size:150px;color:#fff;line-height:1;margin:30px 0 26px}
+
+.s-q{width:150px;height:150px}
+
+.s-recap{display:flex;gap:16px;margin-top:20px}
+
+.s-recap span{background:rgba(255,255,255,.12);border:2px solid rgba(255,206,0,.55);border-radius:999px;padding:14px 24px;font:600 24px/1 var(--sans)}
+
+.s-end .s-logo.bottom{position:absolute;bottom:56px;left:50%;transform:translateX(-50%);height:56px;width:auto}
+
+/* 8 guide */
+
+.gd-route{position:relative;height:390px;margin-top:10px}
+
+.gd-line{position:absolute;left:0;top:30px;width:100%;height:300px}
+
+.gd{position:absolute;display:flex;flex-direction:column;align-items:center;gap:12px;width:200px;text-decoration:none;transform:translateX(-50%)}
+
+.gd span{width:92px;height:92px;border-radius:50%;background:var(--navy);color:#fff;font:700 44px/92px var(--serif);text-align:center;border:6px solid #fff;box-shadow:0 6px 18px rgba(3,40,70,.25)}
+
+.gd b{font:600 25px/1.15 var(--serif);color:var(--ink);text-align:center}
+
+.gd:hover span{background:var(--yellow);color:var(--ink)}
+
+.gd.s1{left:4.5%;top:64px}.gd.s2{left:19%;top:150px}.gd.s3{left:33%;top:200px}.gd.s4{left:49%;top:146px}.gd.s5{left:64%;top:66px}.gd.s6{left:79%;top:130px}.gd.s7{left:95%;top:204px}
+
+.gd.s7 span{background:var(--yellow);color:var(--ink)}
+
+.gd-kit{background:var(--cream);border:2px solid var(--line);border-radius:14px;padding:20px 26px;font-size:23px}
+
+@media (max-width:900px){.ov-bar{flex-direction:column;align-items:flex-start}}
+
+.bk-ov{background:#fff;box-shadow:inset 0 0 0 2px #FFCE00}.bk-ov.cur,.bk-ov:hover{background:#FFF6D1}
+
+.ov-card{display:flex;gap:18px;align-items:center;text-decoration:none;background:var(--navy);color:#fff;border-radius:14px;padding:20px 24px;margin-bottom:40px}
+
+.ov-card .k{flex:none;width:52px;height:52px;border-radius:50%;background:var(--yellow);color:var(--ink);font:700 20px/52px var(--sans);text-align:center}
+
+.ov-card b{display:block;font:600 24px/1.2 var(--serif)}
+
+.ov-card small{display:block;color:#DDEBF6;font-size:15px;margin-top:4px}
+
+.ov-card:hover{background:var(--navy-deep)}
+
+.sl.topo{background:var(--navy) url("./2c015f8f8358e5941f5c.svg");background-size:600px 400px}
+
+.gd b{background:#fff;padding:2px 8px;border-radius:6px}
+
+.s-plus .wp-flow{margin-top:70px}
+
+.tb{text-align:left}
+
+.tb b{display:block;font-weight:800}
+
+.tb small{display:block;font:600 12px/1.2 Inter,sans-serif;margin-top:5px;opacity:.75}
+
+.tb.on small{opacity:.9}
+
+
+
+/* app screenshots */
+
+.shot{margin:18px 0 26px}
+
+.shot img{border-radius:12px;border:1px solid #d5dde6;max-height:420px;width:auto;max-width:100%}
+
+.shot figcaption{font-size:.92rem;color:#556;margin-top:8px}
+
+.sk-blank{background:#FFF1B3;border-radius:5px;padding:1px 5px}
+
+.sk-how a{color:#FFCE00}
+
+.sk-3 .sk-prompt+p{margin-top:16px}.sk-3 > p+.sk-prompt{margin-top:8px}
+
+.sk-3 > p+p{margin-top:16px}
+
+
+
+</style></head>
+
+<body class="handout"><div class="bk-scrim" id="bkscrim"></div><div class="bk-shell"><aside class="bk-side topo" id="bkside"><a class="bk-brand" href="index.html"><img src="./b8bce67142553faecf2d.png" alt="Serial Progress Seeker"><b>The 2027 Agency <em>Atlas</em></b><span class="tier">basic</span></a><a class="bk-me bk-ov" href="overview.html"><b>Live Call Replay</b><small>Watch the call, then flip through the 9 slides.</small></a><a class="bk-me" href="my-agency.html"><b>My Agency Info</b><small>Fill in once. It fills every tool and email.</small></a><div class="bk-g">The Maps</div><ul><li><a class="p" href="part-1.html"><span class="l">Part 1</span>Who We Target</a></li><li><a class="p" href="part-2.html"><span class="l">Part 2</span>The Website Plus Model</a></li><li><a class="p" href="part-3.html"><span class="l">Part 3</span>What We Charge + Your 2027 Number</a></li><li><a class="p" href="part-4.html"><span class="l">Part 4</span>The Map Strategy</a></li><li><a class="p" href="part-5.html"><span class="l">Part 5</span>How We Close</a></li><li><a class="p" href="part-6.html"><span class="l">Part 6</span>How We Onboard</a></li><li><a class="p" href="part-7.html"><span class="l">Part 7</span>How We Deliver Every Package</a></li><li class="sub"><a class="p" href="part-7a.html"><span class="l">Part 7a</span>The Website</a></li><li class="sub"><a class="p" href="part-7b.html"><span class="l">Part 7b</span>Search and AI Optimization</a></li><li class="sub"><a class="p" href="part-7c.html"><span class="l">Part 7c</span>Review System</a></li><li class="sub"><a class="p" href="part-7d.html"><span class="l">Part 7d</span>Social Posting</a></li></ul><div class="bk-g">Your Toolkit</div><ul><li><a class="p" href="handout-1.html"><span class="l">Handout 1</span>Ideal Client Scorecard</a></li><li><a class="p" href="handout-1b.html"><span class="l">Handout 1b</span>Niche Finder AI Prompt</a></li><li><a class="p" href="handout-2.html"><span class="l">Handout 2</span>Service Menu Maker</a></li><li><a class="p" href="handout-2b.html"><span class="l">Handout 2b</span>Client Agreement Maker</a></li><li><a class="p" href="handout-3b.html"><span class="l">Handout 3b</span>Profit Calculator</a></li><li><a class="p" href="handout-4.html"><span class="l">Handout 4</span>The BoTW Weekly Lead Machine (checklist)</a></li><li><a class="p" href="handout-5b.html"><span class="l">Handout 5b</span>Website Proposal Maker</a></li><li><a class="p" href="handout-5c.html"><span class="l">Handout 5c</span>Pushback Cheat Sheet</a></li><li><a class="p" href="handout-5d.html"><span class="l">Handout 5d</span>Sales Kit Maker (8 one-pagers)</a></li><li><a class="p" href="handout-6.html"><span class="l">Handout 6</span>Onboarding Checklist</a></li><li><a class="p" href="handout-6b.html"><span class="l">Handout 6b</span>Welcome Email Maker</a></li><li><a class="p" href="handout-6c.html"><span class="l">Handout 6c</span>Intake Form Questions</a></li><li><a class="p" href="handout-7.html"><span class="l">Handout 7</span>Package Delivery Checklist</a></li><li class="cur"><a class="p" href="handout-7b.html"><span class="l">Handout 7b</span>Getting Access (Step-by-Step Walkthroughs)</a></li></ul></aside>
+
+<div class="bk-main"><div class="bk-top topo"><a href="index.html">The 2027 Agency Atlas</a><button id="bkbtn" type="button">Contents</button></div>
+
+<header class="part-head topo"><div class="in"><div class="tag">Handout 7b · Part 7</div><h1>Getting Access (Step-by-Step Walkthroughs)</h1></div></header><div class="wrap"><main><button class="print-btn" type="button">Print or save as PDF</button><p><em>Checked against each company's own help pages on Dec 14, 2026. These menus change, so if a button has moved, follow the help link.</em></p>
+
+<p><strong>The golden rule: the client owns every account. You get added as a manager.</strong> Never ask for their passwords. Every platform below lets the owner invite you with your own email, and none of them need the owner's password.</p>
+
+<p><strong>Before the kickoff call, have these ready:</strong></p>
+
+<ul><li>A Google account for your agency (for Google Business Profile and Search Console)</li><li>A Facebook business portfolio for your agency, and its ID (<a href="#portfolio-id">how to set it up or find it</a>)</li><li>A ChatGPT account under your agency email</li><li>A Bing Places agency account (optional, see <a class="wlink" href="#w5">W5</a>)</li></ul>
+
+<p><strong>Best trick:</strong> do the owner steps <strong>together on the kickoff call</strong>, screen sharing. Most of them need a code sent to the business phone or email, and the owner has those.</p>
+
+<table><thead><tr><th>#</th><th>Walkthrough</th><th>Who does it</th><th>Time</th></tr></thead><tbody><tr><td><a class="wlink" href="#w1">W1</a></td><td>Google Business Profile: add you as a Manager</td><td>Owner</td><td>2 min</td></tr><tr><td><a class="wlink" href="#w2">W2</a></td><td>Google review link and QR code</td><td>You</td><td>2 min</td></tr><tr><td><a class="wlink" href="#w3">W3</a></td><td>Google Search Console + sitemap</td><td>You (and the owner, to add you)</td><td>10 min</td></tr><tr><td><a class="wlink" href="#w4">W4</a></td><td>Bing Webmaster Tools + sitemap</td><td>You</td><td>5 min</td></tr><tr><td><a class="wlink" href="#w5">W5</a></td><td>Bing Places</td><td>You</td><td>5 min, then 7–12 days to go live</td></tr><tr><td><a class="wlink" href="#w6">W6</a></td><td>Apple Business (Apple Maps)</td><td>Owner</td><td>5 min</td></tr><tr><td><a class="wlink" href="#w7">W7</a></td><td>Facebook and Instagram</td><td>Owner</td><td>3 min</td></tr><tr><td><a class="wlink" href="#w8">W8</a></td><td>Yelp</td><td>Owner</td><td>2 min</td></tr><tr><td><a class="wlink" href="#w9">W9</a></td><td>ChatGPT Business Hub</td><td>Owner, then you</td><td>10 min</td></tr></tbody></table>
+
+<hr>
+
+<h4 id="w1">W1. Google Business Profile: the client makes you a Manager</h4>
+
+<p><strong>Start at:</strong> <a href="https://business.google.com">business.google.com</a>, or the owner searches Google for "my business" while signed in.</p>
+
+<p><strong>The owner does this:</strong></p>
+
+<ol><li>Open the Business Profile.</li><li>Click <strong>More</strong>, then <strong>Business Profile settings</strong>, then <strong>People and access</strong>.</li><li>Click the <strong>Add</strong> icon (top left).</li><li>Type your agency email.</li><li>Under Access, pick <strong>Manager</strong>.</li><li>Click <strong>Invite</strong>.</li></ol>
+
+<p><em>Can't see Add? Google says to do it in the Google Maps app instead.</em></p>
+
+<p><strong>You do this:</strong> open the invite email from Google and accept it. The owner gets an email when you're in.</p>
+
+<p><strong>Why Manager and not Owner:</strong> a Manager can do almost everything you need. A Manager can't add or remove people or delete the profile. That keeps the client in charge, and it keeps you safe too.</p>
+
+<p><strong>Good to know</strong></p>
+
+<ul><li>For your first 7 days as a Manager, some settings are locked. That's normal.</li><li>Everyone needs their own Google account. Google won't let you add a group email.</li></ul>
+
+<p><strong>Nobody has the login, or it was never claimed?</strong></p>
+
+<ul><li><strong>Never claimed:</strong> the owner finds the business in Google Maps and clicks <strong>Claim this business</strong>, then <strong>Manage now</strong>, then picks a way to verify.</li><li><strong>Someone else claimed it</strong> (an old employee or an old agency): go to <a href="https://business.google.com/add">business.google.com/add</a>, find the business and click <strong>Request Access</strong>. Whoever has it now gets <strong>3 days</strong> to answer. If they don't, the confirmation email may give you a <strong>Verify</strong> option, though Google says it isn't always offered.</li><li><strong>Ways to verify:</strong> phone or text, email, a live video call (at the business, during open hours) or a postcard (arrives within 14 days). Google decides which ones show up. While you wait, don't change the name, address or category.</li></ul>
+
+<p><strong>Email to send the owner:</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">2-minute favor: add us to your Google profile</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>To get <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span> showing up higher on Google, we need to be added as a manager on your Google Business Profile. You stay the owner, and you never share your password.</p>
+
+<ol><li>On a computer, sign in to the Google account that manages your business and go to business.google.com.</li><li>Open your Business Profile. Click <strong>More</strong>, then <strong>Business Profile settings</strong>, then <strong>People and access</strong>.</li><li>Click <strong>Add</strong> (top left).</li><li>Type: <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span></li><li>Under Access, choose <strong>Manager</strong>, then click <strong>Invite</strong>.</li></ol>
+
+<p>Don't see Add? You can do the same thing in the Google Maps app. Stuck, or not sure which Google account it's on? Reply and we'll do it together in 5 minutes.</p>
+
+<p>Thanks!<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p><strong>If nobody can find the login, send this instead:</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">Let's get your Google profile back in your hands</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>It looks like no one at <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span> has the login for your Google Business Profile. That's very common, and we can fix it.</p>
+
+<p>Google needs to confirm it's really you, usually with a code sent to the business phone or email, or a short video call at the shop. Can we do it together on a quick call? Here's my calendar: <span class="ag ag-empty" data-ag="bookingLink" data-ph="[SCHEDULING LINK]">[SCHEDULING LINK]</span></p>
+
+<p>Thanks,<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p>Help: <a href="https://support.google.com/business/answer/3403100">owners and managers</a> · <a href="https://support.google.com/business/answer/4566671">request access</a> · <a href="https://support.google.com/business/answer/7107242">verify</a></p>
+
+<hr>
+
+<h4 id="w2">W2. Google review link and QR code (for the Review System)</h4>
+
+<p>This gives you the client's <strong>direct review link</strong>: one tap opens the Google "write a review" box for their business. You'll point the short link and the QR code at it.</p>
+
+<p><strong>Step 1: Copy the direct review link (you, as Manager, on a computer)</strong></p>
+
+<ol><li>Sign in to Google with the account that has Manager access (<a class="wlink" href="#w1">W1</a>).</li><li>Search Google for <strong>my business</strong>, then open the client's profile. Or open it from <a href="https://business.google.com">business.google.com</a>.</li><li>Click <strong>Read Reviews</strong>, then <strong>Get more reviews</strong> (the share icon).</li><li>Click <strong>Copy</strong>. That's the direct review link. Paste it somewhere safe, like the client's notes.</li></ol>
+
+<p>Google only makes this on a computer, not on a phone.</p>
+
+<p><strong>Step 2: Test it</strong></p>
+
+<ul><li>Paste the link into a new browser window. The "write a review" box for the right business should open.</li></ul>
+
+<p><strong>Step 3: Make the short link</strong></p>
+
+<ul><li>In SeekHost, open the client's site and add a redirect from <code>/review</code> to the direct review link. Now <code>theirsite.com/review</code> goes straight to the review box.</li><li>Why bother? The short link is easy to type and easy to print. If Google ever changes the review link, you update the redirect and every printed card keeps working.</li></ul>
+
+<p><strong>Step 4: Make the QR code for the short link</strong></p>
+
+<ol><li>In Google Chrome on a computer, open <code>theirsite.com/review</code>.</li><li>Click the <strong>⋮</strong> menu (top right), then <strong>Cast, save, and share</strong>, then <strong>Create QR code</strong>.</li><li>Click <strong>Download</strong>. You get a QR code image for the short link.</li><li>Scan it with your phone to check that it opens the review box.</li></ol>
+
+<p>Google's <strong>Get more reviews</strong> box also shows its own QR code (right-click it, then <strong>Save image as...</strong>). It works, but it points straight at Google, so it can't be updated later. Use the one for the short link on printed cards.</p>
+
+<p><strong>Step 5: Put it on the card</strong></p>
+
+<ul><li>Front: their logo and <em>"Help us grow by leaving a review. It takes around 2 minutes but helps us reach more of our ideal customers."</em></li><li>Back: the QR code, <em>"Scan to leave us a review"</em> and the short link.</li><li>See the sample card in <a href="part-7c.html">Part 7c</a>.</li></ul>
+
+<p><strong>Rule:</strong> never offer anything in return for a review: no discounts, no freebies. Google treats that as fake engagement and doesn't allow it.</p>
+
+<p>Help: <a href="https://support.google.com/business/answer/16816815">Create a Google link or QR code to request reviews</a></p>
+
+<hr>
+
+<h4 id="w3">W3. Google Search Console and the sitemap</h4>
+
+<p>Search Console tells Google every page on the site and shows what people search to find it.</p>
+
+<p><strong>Start at:</strong> <a href="https://search.google.com/search-console">search.google.com/search-console</a></p>
+
+<p><strong>Add the site (you do this):</strong></p>
+
+<ol><li>Click <strong>+ Add property</strong>.</li><li>Pick <strong>Domain</strong> if you can edit the domain's DNS, because it covers the whole site. Otherwise pick <strong>URL prefix</strong> and type the full address (<code>https://theirsite.com/</code>).</li><li>Verify you control it:<ul><li><strong>Domain:</strong> add the TXT record Google shows you to the domain's DNS, then click <strong>Verify</strong>. It can take a while to show up, so if it fails, try again later.</li><li><strong>URL prefix:</strong> the easiest way is the <strong>HTML tag</strong>. Paste it into the homepage <code>&lt;head&gt;</code> in SeekHost, publish the site, then click <strong>Verify</strong>. You can also upload Google's HTML file to the site.</li></ul></li><li><strong>Never delete the tag, file or record afterward.</strong> Taking it off un-verifies the site.</li></ol>
+
+<p><strong>Submit the sitemap (you do this):</strong></p>
+
+<ol><li>In the left menu, open <strong>Sitemaps</strong>.</li><li>Under <strong>Add a new sitemap</strong>, type <code>sitemap.xml</code> and click <strong>Submit</strong>. The full address is <code>theirsite.com/sitemap.xml</code>. You'll also find it on the site's SeekHost dashboard.</li></ol>
+
+<p><strong>If the client already has Search Console, the owner adds you:</strong></p>
+
+<ol><li><strong>Settings</strong>, then <strong>Users and permissions</strong>, then <strong>Add user</strong>.</li><li>Type your Google email and pick <strong>Full</strong>.</li></ol>
+
+<p><em>Full is enough to see everything and submit sitemaps. Only an Owner can add other people.</em></p>
+
+<p><strong>If they already have Search Console, email the owner:</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">One more quick add: Google Search Console</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>You already have Google Search Console set up for your website. Nice! Could you add us so we can watch how people find you?</p>
+
+<ol><li>Go to search.google.com/search-console and pick your website at the top left.</li><li>Click <strong>Settings</strong>, then <strong>Users and permissions</strong>, then <strong>Add user</strong>.</li><li>Type: <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span></li><li>Choose <strong>Full</strong>, then click <strong>Add</strong>.</li></ol>
+
+<p>Thanks!<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p>Help: <a href="https://support.google.com/webmasters/answer/34592">add a site</a> · <a href="https://support.google.com/webmasters/answer/9008080">verify</a> · <a href="https://support.google.com/webmasters/answer/7451001">sitemaps</a> · <a href="https://support.google.com/webmasters/answer/7687615">add users</a></p>
+
+<hr>
+
+<h4 id="w4">W4. Bing Webmaster Tools and the sitemap</h4>
+
+<p>This gets the site into Bing search. It takes 5 minutes once Search Console is done.</p>
+
+<p><strong>Start at:</strong> <a href="https://www.bing.com/webmasters">bing.com/webmasters</a></p>
+
+<p><strong>You do this (the easy way):</strong></p>
+
+<ol><li>Sign in.</li><li>Pick <strong>Import from Google Search Console</strong> and allow it to view your Search Console.</li><li>Tick the client's site and click <strong>Import</strong>.</li></ol>
+
+<p>That's it. The site is verified, and its sitemap comes over too.</p>
+
+<p><strong>No Search Console yet?</strong> Add the site by hand and verify it with the <strong>meta tag</strong> (paste it in the homepage <code>&lt;head&gt;</code> in SeekHost) or the <strong>XML file</strong>. Then open <strong>Sitemaps</strong> and click <strong>Submit sitemaps</strong>.</p>
+
+<p><strong>Adding a teammate:</strong> the new person signs up for Bing Webmaster Tools first. Then an admin opens <strong>User management</strong>, types their email, picks <strong>Read/Write</strong> and clicks <strong>Add</strong>. They don't have to accept anything.</p>
+
+<p>Help: <a href="https://www.bing.com/webmasters/help/add-and-verify-site-12184f8b">add and verify a site</a> · <a href="https://www.bing.com/webmasters/help/Sitemaps-3b5cf6ed">sitemaps</a> · <a href="https://www.bing.com/webmasters/help/how-to-add-users-to-your-site-account-d5d00364">add users</a></p>
+
+<hr>
+
+<h4 id="w5">W5. Bing Places (Bing Maps and Copilot)</h4>
+
+<p><strong>Bing Places moved:</strong> it's now at <a href="https://www.bing.com/forbusiness">bing.com/forbusiness</a>, no longer bingplaces.com.</p>
+
+<p><strong>The easy way, once Google is done (you do this):</strong></p>
+
+<ol><li>Sign in at bing.com/forbusiness. Use your agency account if you set one up (see below).</li><li>Pick <strong>Import from your Google Business Profile</strong>.</li><li>Sign in to the Google account that manages the client's profile, and choose how often to sync.</li><li>Import the listing.</li></ol>
+
+<p>Because the Google profile is already verified, Bing verifies it too. It goes live in <strong>7–12 days</strong>.</p>
+
+<p><strong>Good to know</strong></p>
+
+<ul><li>The import brings over <strong>every</strong> location on that Google account. You can't pick and choose.</li><li>After the import, make changes in Google, not Bing. Bing copies them over.</li><li><strong>Agency account:</strong> Bing offers a free agency account for managing many clients. Look for the link while you set up your profile. When verification is needed, Bing sends the client's PIN to the client's email or address.</li><li>Bing's help pages don't show a way to add a user to someone else's listing yet, so manage it from your agency account.</li></ul>
+
+<p><strong>If Bing sends the client a PIN, give them a heads-up:</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">Watch for a code from Bing</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>We're adding <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span> to Bing Maps. Bing may send a short PIN to your business email or by mail to the business address. When it comes, just forward it to me or text it to <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span>.</p>
+
+<p>Thanks!<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p>Help: <a href="https://www.bing.com/forbusiness/help/createYourListing">create or claim a listing</a> · <a href="https://www.bing.com/forbusiness/help/syncGoogleBusinessProfile">import from Google</a> · <a href="https://www.bing.com/forbusiness/help/agencies">agencies</a></p>
+
+<hr>
+
+<h4 id="w6">W6. Apple Business (Apple Maps, Siri, Apple's AI)</h4>
+
+<p><strong>Name change:</strong> Apple Business Connect is now just <strong>Apple Business</strong>.</p>
+
+<p><strong>Start at:</strong> <a href="https://business.apple.com">business.apple.com</a></p>
+
+<p><strong>The owner claims the location:</strong></p>
+
+<ol><li>Sign in with their Apple Account.</li><li>Go to <strong>Brands</strong>, then <strong>Locations</strong>, then <strong>Add Location</strong>, then <strong>Add single location</strong>.</li><li>Type the business name and pick the existing place on the map.</li><li>Check the pin, category, phone and hours.</li><li>Verify. The quickest way is <strong>Phone Verification</strong>: Apple calls the business phone with a 4-digit code.</li></ol>
+
+<p><em>Someone else already manages it?</em> Click <strong>Request Transfer</strong> and attach proof, like a business license or utility bill. Apple reviews it within 5 business days.</p>
+
+<p><strong>The owner adds you (pick one):</strong></p>
+
+<ul><li><strong>Invite you as a person (simplest):</strong> go to <strong>People</strong>, then <strong>Users</strong>, then <strong>Add</strong>, then <strong>Send Email</strong>. Type your Apple Account email, pick <strong>Marketing Administrator</strong>, and click <strong>Invite</strong>. Watch for Apple's email and accept it.</li><li><strong>Partner access (if your agency is registered with Apple):</strong> go to <strong>Settings</strong>, then <strong>Integrations</strong>, then <strong>Partner Access</strong>, then <strong>Share Access</strong>. Enter your Partner Organization ID, pick <strong>Locations</strong> and click <strong>Invite</strong>. Both businesses must be verified by Apple first.</li></ul>
+
+<p><strong>Don't</strong> ask for Organization Administrator. That's full control of their account.</p>
+
+<p><strong>Email to send the owner:</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">Getting <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span> right on Apple Maps</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>iPhone users find businesses through Apple Maps and Siri, so we want your listing there to be complete and correct. Two steps, about 5 minutes:</p>
+
+<p><strong>1. Claim your listing</strong></p>
+
+<ol><li>Go to business.apple.com and sign in with your Apple Account.</li><li>Click <strong>Brands</strong>, then <strong>Locations</strong>, then <strong>Add Location</strong>, then <strong>Add single location</strong>.</li><li>Find <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span> on the map and pick it.</li><li>Choose <strong>Phone Verification</strong>. Apple calls the business phone with a 4-digit code.</li></ol>
+
+<p><strong>2. Add us</strong></p>
+
+<ol><li>Click <strong>People</strong>, then <strong>Users</strong>, then <strong>Add</strong>, then <strong>Send Email</strong>.</li><li>Type: <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span></li><li>Choose <strong>Marketing Administrator</strong>, then click <strong>Invite</strong>.</li></ol>
+
+<p>Since Apple calls the business phone, it's often easiest to do this together. Grab a time here: <span class="ag ag-empty" data-ag="bookingLink" data-ph="[SCHEDULING LINK]">[SCHEDULING LINK]</span></p>
+
+<p>Thanks!<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p>Help: <a href="https://support.apple.com/guide/business/abcb98816a34/web">locations</a> · <a href="https://support.apple.com/guide/business/axme2e2158c6/web">add users</a> · <a href="https://support.apple.com/guide/business/axm97dd59159/web">roles</a> · <a href="https://support.apple.com/guide/business/abcb3f4a4f2f/web">partner access</a></p>
+
+<hr>
+
+<h4 id="w7">W7. Facebook and Instagram (for Social Posting)</h4>
+
+<h4 id="portfolio-id">Your agency's business portfolio ID</h4>
+
+<p>The owner needs this number to give you partner access. You set it up once, then save it in <a href="my-agency.html">My Agency Info</a> so it fills into every email.</p>
+
+<p><strong>Don't have a business portfolio yet? (you do this once):</strong></p>
+
+<ol><li>Go to <a href="https://business.facebook.com">business.facebook.com</a>.</li><li>Open the menu under <strong>Home</strong> at the top left and choose <strong>Create a business portfolio</strong>.</li><li>Type your agency's name (no special characters) and click <strong>Create</strong>.</li><li>If Meta asks, enter your name and business email, then confirm the email Meta sends you.</li></ol>
+
+<p><strong>Find your ID:</strong></p>
+
+<ol><li>In <a href="https://business.facebook.com">Meta Business Suite</a>, open <strong>Settings</strong>.</li><li>Click <strong>Business portfolio info</strong> in the left menu.</li><li>Your ID number is under your portfolio name. Copy it into <a href="my-agency.html">My Agency Info</a>.</li></ol>
+
+<p>Help: <a href="https://www.facebook.com/help/1181250022022158">find your business portfolio ID</a> · <a href="https://www.facebook.com/business/help/1710077379203657">create a business portfolio</a></p>
+
+<p><strong>Best way, partner access (the owner does this):</strong></p>
+
+<ol><li>Open <a href="https://business.facebook.com">Meta Business Suite</a>, then <strong>Settings</strong>.</li><li>Under Users, click <strong>Partners</strong>.</li><li>Click <strong>Add</strong>, then <strong>Give a partner access to your assets</strong>.</li><li>Type your agency's <strong>business portfolio ID</strong> (<a href="#portfolio-id">how to find it</a>) and click <strong>Next</strong>.</li><li>Tick their <strong>Facebook Page</strong> and <strong>Instagram account</strong>. Choose <strong>partial access</strong> with content and messages turned on.</li><li>Click <strong>Assign assets</strong>.</li></ol>
+
+<p>You don't have to accept anything. The Page and Instagram show up in your own Business Suite.</p>
+
+<p><em>Owner doesn't see Partners?</em> They don't have full control of their business portfolio. Whoever does has to do it.</p>
+
+<p><strong>Simple way, if their Page isn't in Business Suite:</strong></p>
+
+<ol><li>The owner switches into the Page.</li><li>They go to <strong>Settings &amp; privacy</strong>, then <strong>Settings</strong>, then <strong>Page setup</strong>, then <strong>Page access</strong>.</li><li>Next to People with Facebook access, they click <strong>Add New</strong>, pick you, leave <strong>full control off</strong>, and click <strong>Give Access</strong>.</li><li>You click <strong>Review Invite</strong> in your notifications, then <strong>Accept</strong>.</li></ol>
+
+<p><strong>Never take full control.</strong> You don't need it. It can remove the owner, and that's not a position you want to be in.</p>
+
+<p><strong>Email to send the owner (partner access):</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">Give us access to post on your Facebook and Instagram</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>To start posting for <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span>, we need access to your Facebook Page and Instagram. You stay the owner, and you never share a password.</p>
+
+<ol><li>On a computer, go to business.facebook.com and open <strong>Settings</strong>.</li><li>Under Users, click <strong>Partners</strong>.</li><li>Click <strong>Add</strong>, then <strong>Give a partner access to your assets</strong>.</li><li>Type our business ID: <span class="ag ag-empty" data-ag="fbId" data-ph="[YOUR PORTFOLIO ID]">[YOUR PORTFOLIO ID]</span></li><li>Tick your Facebook Page and your Instagram account. Choose partial access with content and messages turned on.</li><li>Click <strong>Assign assets</strong>.</li></ol>
+
+<p>Don't see Partners? Someone else at your business has full control of the account and will need to do this step. Reply and we'll help you find out who.</p>
+
+<p>Thanks!<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p><strong>If their Page isn't in Business Suite, send this one:</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">Quick Facebook access for <span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span></b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>Here's the quick way to give us access to your Facebook Page:</p>
+
+<ol><li>On Facebook, switch into your business Page.</li><li>Click <strong>Settings &amp; privacy</strong>, then <strong>Settings</strong>, then <strong>Page setup</strong>, then <strong>Page access</strong>.</li><li>Next to People with Facebook access, click <strong>Add New</strong>.</li><li>Search for <span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span> and pick me. Leave full control <strong>off</strong>.</li><li>Click <strong>Give Access</strong>.</li></ol>
+
+<p>Thanks!<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p>Help: <a href="https://www.facebook.com/business/help/1717412048538897">partner access</a> · <a href="https://www.facebook.com/help/187316341316631">give Page access</a> · <a href="https://www.facebook.com/help/1021117938014211">accept an invite</a></p>
+
+<hr>
+
+<h4 id="w8">W8. Yelp</h4>
+
+<p><strong>The owner claims it (if they haven't):</strong> search for the business at <a href="https://biz.yelp.com">biz.yelp.com</a>, click claim, and verify by phone.</p>
+
+<p><strong>The owner adds you:</strong></p>
+
+<ol><li>Go to <strong>Account Settings</strong>, then <strong>User Management</strong>, then <strong>Invite a User</strong>.</li><li>Pick a job title and type your email.</li><li>Pick the location and click <strong>Send Invite</strong>.</li></ol>
+
+<p><strong>You:</strong> click <strong>Accept Invitation</strong> in Yelp's email. In Gmail, it may land in the Social tab.</p>
+
+<p><strong>Heads up:</strong> Yelp has no roles. Every user gets the same access as the owner, including billing. Only change what you were hired to change.</p>
+
+<p><em>Tip:</em> tell owners to log in now and then. Yelp can unclaim a page nobody logs into.</p>
+
+<p><strong>Email to send the owner:</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">Add us to your Yelp page</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>One more quick one, so we can keep your Yelp page up to date:</p>
+
+<ol><li>Sign in at biz.yelp.com.</li><li>Click <strong>Account Settings</strong>, then <strong>User Management</strong>, then <strong>Invite a User</strong>.</li><li>Type: <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span></li><li>Pick <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span>, then click <strong>Send Invite</strong>.</li></ol>
+
+<p>If you've never claimed your Yelp page, search for <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span> at biz.yelp.com and claim it first. Yelp verifies it by calling the business phone.</p>
+
+<p>Thanks!<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p>Help: <a href="https://biz.yelp.com/support-center/article/How-do-I-claim-a-business-page">claim</a> · <a href="https://biz.yelp.com/support-center/article/How-do-I-set-up-additional-logins-for-my-Yelp-Business-Account">add users</a></p>
+
+<hr>
+
+<h4 id="w9">W9. ChatGPT Business Hub</h4>
+
+<p>OpenAI calls this <strong>Businesses in ChatGPT</strong>, run through <strong>Business Hub</strong>. It launched in beta on Nov 10, 2026. Claiming it lets the business control what ChatGPT shows about it.</p>
+
+<p><strong>Before you start</strong></p>
+
+<ul><li>Local businesses can usually claim <strong>only a listing ChatGPT already has</strong>. Many can't add themselves yet. If Business Hub offers a "create" option for that location, use it.</li><li>The <strong>owner</strong> (or someone they authorize) does the claim. Then the owner <strong>adds you as an admin</strong>, so you manage it from your own ChatGPT account.</li><li>Each location is its own profile.</li><li>You don't need to buy ads to claim it or manage it.</li><li>Claiming doesn't promise more ChatGPT recommendations. It makes sure what ChatGPT shows is right.</li></ul>
+
+<p><strong>Step 1: Find the listing</strong></p>
+
+<ol><li>Sign in to ChatGPT on the web (best on the kickoff call, with the owner).</li><li>Go to <strong>chatgpt.com/business-hub</strong>, or click <strong>Business Hub</strong> in the sidebar.</li><li>Search for the business by name.</li><li>Pick the one with the right <strong>street address and city</strong>. Several locations can share one website, so check the address.</li></ol>
+
+<p><strong>Step 2: Verify</strong> Pick one of the options the listing shows. They change from listing to listing.</p>
+
+<ul><li><strong>Business phone:</strong> a code comes by text, WhatsApp or an automated call to the number on the listing. Do it while the owner is there.</li><li><strong>Business email:</strong> a code goes to the email tied to the business.</li><li><strong>Website domain:</strong> the easy one for us, because we run their website. Business Hub gives you a tag to add to the homepage, a file to upload, or a DNS record. Easiest: paste the tag into the homepage <code>&lt;head&gt;</code> in SeekHost, the same way you verify Search Console (<a class="wlink" href="#w3">W3</a>).</li></ul>
+
+<p>Never share a verification code with anyone, including support.</p>
+
+<p><strong>Step 3: Wait for approval</strong></p>
+
+<ul><li>OpenAI emails a yes, or asks for more information.</li><li>They may also ask the owner for an <strong>ID check through Persona</strong> (business registration, proof they own it, or a photo ID). Only the owner can do this.</li><li>Once approved, the listing gets a <strong>blue check</strong>.</li></ul>
+
+<p><strong>Step 4: Add yourself as an admin</strong></p>
+
+<ol><li>The owner opens the business in Business Hub.</li><li>They click <strong>Admins</strong>, then <strong>Add member</strong>.</li><li>They enter <strong>your</strong> ChatGPT email. Pick <strong>"Invite without ad account access"</strong> if it shows up.</li><li>You accept the invite from that same account.</li></ol>
+
+<p>You can manage it now. The owner still owns it.</p>
+
+<p><strong>Step 5: Clean up the profile</strong></p>
+
+<ul><li>Fix the <strong>website, description and category</strong>. Write the description using [SEARCH KEYWORD PHRASE] words, in plain English.</li><li>Changes are reviewed before they go live, so give them a few days.</li><li>You can't change the logo yet. The name can only change capitalization. Any other name change goes through OpenAI.</li></ul>
+
+<p><strong>Stuck?</strong></p>
+
+<ul><li><strong>No listing found:</strong> try the city or ZIP code in the street field. Don't claim a different location to get around it.</li><li><strong>Someone else already claimed it:</strong> use the <strong>•••</strong> menu, then <strong>Dispute ownership</strong>.</li><li><strong>Started before:</strong> sign in with the account that started it and click <strong>Continue setup</strong>. Don't make a duplicate.</li></ul>
+
+<p><em>This feature is new and still changing. Check Business Hub for the current steps before you walk the owner through it.</em></p>
+
+<p>Until you accept the invite, it shows "Invitation pending."</p>
+
+<p><strong>Email to send the owner:</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">Let's claim <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span> on ChatGPT</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>More and more people ask ChatGPT where to go. ChatGPT now lets business owners claim their listing so it shows the right details, and only the owner can do it. Takes about 10 minutes:</p>
+
+<ol><li>Sign in to ChatGPT on a computer (a free account is fine) and go to chatgpt.com/business-hub.</li><li>Search for <span class="ag ag-empty" data-ag="c.biz" data-ph="[BUSINESS NAME]">[BUSINESS NAME]</span> and pick the one with your street address.</li><li>Verify it. The easiest way is a code sent to your business phone or email. If it offers a website check, tell me and I'll handle that part.</li><li>ChatGPT may ask for a quick photo-ID check. That's normal.</li><li>Once you're approved, click <strong>Admins</strong>, then <strong>Add member</strong>, and type: <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span></li></ol>
+
+<p>Want to do it together? Grab a time here: <span class="ag ag-empty" data-ag="bookingLink" data-ph="[SCHEDULING LINK]">[SCHEDULING LINK]</span></p>
+
+<p>Thanks!<br><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p>Help: <a href="https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt">Setting up your business on ChatGPT</a></p>
+
+<hr>
+
+<h4>Copy-and-send: all the access in one email</h4>
+
+<p>Send this the day they pay, so the kickoff call goes fast. There are two versions. Pick the one for their package.</p>
+
+<p><strong>Authority and Expansion clients</strong></p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">2 quick things so we can get you found</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>Before our kickoff call, could you add us to these? Each one takes about 2 minutes, and you never have to share a password.</p>
+
+<ol><li><strong>Google:</strong> Business Profile &gt; More &gt; Business Profile settings &gt; People and access &gt; Add &gt; <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span> &gt; <strong>Manager</strong> &gt; Invite</li><li><strong>Yelp:</strong> Account Settings &gt; User Management &gt; Invite a User &gt; <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span></li></ol>
+
+<p>Stuck on either one? No problem. We'll do them together on the call. We'll also do Apple Maps and ChatGPT together then, because those send a code to your business phone.</p>
+
+<p><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<p><strong>Be Seen Everywhere clients</strong> (adds Facebook and Instagram, for Social Posting)</p>
+
+<div class="mc"><div class="mc-top"><b class="mc-lbl">Email to copy and send</b><span class="mc-to"><input data-mailto="first" placeholder="Client first name" aria-label="Client first name"><input data-mailto="biz" placeholder="Business name" aria-label="Client business name"></span></div><div class="mc-subj"><span>Subject</span><b class="mc-s">3 quick things so we can get you found</b><button type="button" data-mc="s">Copy subject</button></div><div class="mc-body"><p>Hi <span class="ag ag-empty" data-ag="c.first" data-ph="[FIRST NAME]">[FIRST NAME]</span>,</p>
+
+<p>Before our kickoff call, could you add us to these? Each one takes about 2 minutes, and you never have to share a password.</p>
+
+<ol><li><strong>Google:</strong> Business Profile &gt; More &gt; Business Profile settings &gt; People and access &gt; Add &gt; <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span> &gt; <strong>Manager</strong> &gt; Invite</li><li><strong>Facebook and Instagram:</strong> Business Suite &gt; Settings &gt; Partners &gt; Add &gt; Give a partner access to your assets &gt; ID <span class="ag ag-empty" data-ag="fbId" data-ph="[YOUR PORTFOLIO ID]">[YOUR PORTFOLIO ID]</span></li><li><strong>Yelp:</strong> Account Settings &gt; User Management &gt; Invite a User &gt; <span class="ag ag-empty" data-ag="loginEmail" data-ph="[YOUR LOGIN EMAIL]">[YOUR LOGIN EMAIL]</span></li></ol>
+
+<p>Stuck on any of them? No problem. We'll do them together on the call. We'll also do Apple Maps and ChatGPT together then, because those send a code to your business phone.</p>
+
+<p><span class="ag ag-empty" data-ag="yourName" data-ph="[YOUR NAME]">[YOUR NAME]</span><br><span class="ag ag-empty" data-ag="name" data-ph="[YOUR AGENCY NAME]">[YOUR AGENCY NAME]</span> · <span class="ag ag-empty" data-ag="phone" data-ph="[YOUR PHONE]">[YOUR PHONE]</span></p></div><div class="mc-foot"><button type="button" class="mc-copy" data-mc="b">Copy message</button><a class="mc-edit" href="my-agency.html" target="_blank" rel="noopener">Your details come from My Agency Info</a></div></div>
+
+<hr><nav class="pn"><a href="handout-7.html"><small>← Previous</small><b>Handout 7</b></a></nav></main></div></div></div>
+
+<script>(function(){var b=document.body;function t(){b.classList.toggle('nav-open')}
+
+var x=document.getElementById('bkbtn');if(x)x.addEventListener('click',t);var s=document.getElementById('bkscrim');if(s)s.addEventListener('click',t);
+
+var L=[].slice.call(document.querySelectorAll('.bk-chs a')),S=[].slice.call(document.querySelectorAll('section.ch'));
+
+function m(){var y=scrollY+140,c=0;S.forEach(function(e,i){if(e.offsetTop<=y)c=i});L.forEach(function(a,i){a.classList.toggle('on',i===c)})}
+
+if(L.length){addEventListener('scroll',m,{passive:true});m()}
+
+document.querySelectorAll('.print-btn').forEach(function(p){p.addEventListener('click',function(){print()})})})();</script>
+
+<script>
+
+/* The 2027 Agency Atlas: fills your agency info into every page, and runs the copy-ready emails.
+
+   Agency info comes from "My Agency Info" (localStorage atlasAgency). Client name comes from the email cards (atlasMailTo). */
+
+(function () {
+
+  function read(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch (e) { return {}; } }
+
+  var DEFAULT_NAME = 'Your Agency Name';
+
+
+
+  function value(key, ag, cl) {
+
+    if (key.indexOf('c.') === 0) return (cl[key.slice(2)] || '').trim();
+
+    var v = (ag[key] || '').toString().trim();
+
+    if (key === 'loginEmail' && !v) v = (ag.email || '').trim();
+
+    if (key === 'name' && v === DEFAULT_NAME) v = '';
+
+    if ((key === 'color' || key === 'accent') && v) v = v.toUpperCase();
+
+    if (key === 'cityState') { var c = (ag.city || '').toString().trim(), st = (ag.state || '').toString().trim(); v = c && st ? c + ', ' + st : (c || st); }
+
+    return v;
+
+  }
+
+
+
+  function fill() {
+
+    var ag = read('atlasAgency'), cl = read('atlasMailTo');
+
+    document.querySelectorAll('[data-ag]').forEach(function (el) {
+
+      var v = value(el.getAttribute('data-ag'), ag, cl);
+
+      el.textContent = v || el.getAttribute('data-ph');
+
+      el.classList.toggle('ag-empty', !v);
+
+    });
+
+    document.querySelectorAll('[data-mailto]').forEach(function (inp) {
+
+      if (document.activeElement !== inp) inp.value = cl[inp.getAttribute('data-mailto')] || '';
+
+    });
+
+  }
+
+  window.ATfill = fill;
+
+
+
+  function copy(text, btn) {
+
+    var done = function () { var t = btn.textContent; btn.textContent = 'Copied ✓'; setTimeout(function () { btn.textContent = t; }, 1500); };
+
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+
+    function fallback() {
+
+      var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+
+      try { document.execCommand('copy'); done(); } catch (e) {} document.body.removeChild(ta);
+
+    }
+
+  }
+
+
+
+  function bodyText(el) {
+
+    // plain text with blank lines between paragraphs and one line per list item
+
+    var out = [];
+
+    el.querySelectorAll(':scope > p, :scope > ol, :scope > ul, :scope > h3, :scope > h4').forEach(function (b) {
+
+      if (b.tagName === 'OL' || b.tagName === 'UL') {
+
+        var n = 0;
+
+        out.push([].map.call(b.children, function (li) { n++; return (b.tagName === 'OL' ? n + '. ' : '- ') + li.innerText.trim(); }).join('\n'));
+
+      } else out.push(b.innerText.trim());
+
+    });
+
+    return out.join('\n\n');
+
+  }
+
+
+
+  document.addEventListener('click', function (e) {
+
+    var b = e.target.closest('[data-mc]'); if (!b) return;
+
+    var card = b.closest('.mc');
+
+    if (b.getAttribute('data-mc') === 's') copy(card.querySelector('.mc-s').innerText.trim(), b);
+
+    else copy(bodyText(card.querySelector('.mc-body')), b);
+
+  });
+
+  document.addEventListener('input', function (e) {
+
+    var k = e.target.getAttribute && e.target.getAttribute('data-mailto'); if (!k) return;
+
+    var cl = read('atlasMailTo'); cl[k] = e.target.value; localStorage.setItem('atlasMailTo', JSON.stringify(cl)); fill();
+
+  });
+
+  window.addEventListener('storage', fill);
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill); else fill();
+
+  // links like handout-7b.html#w7: jump again once fonts and filled-in cards have settled the layout
+
+  function rejump() { var id = decodeURIComponent(location.hash.slice(1)); var el = id && document.getElementById(id); if (el) el.scrollIntoView({ block: 'start' }); }
+
+  window.addEventListener('load', function () { rejump(); setTimeout(rejump, 300); });
+
+  window.addEventListener('hashchange', function () { setTimeout(rejump, 0); });
+
+})();
+
+
+
+</script>
+
+</body><div id="codex-browser-sidebar-comments-root" style="position: fixed; inset: 0px; pointer-events: none; z-index: 2147483647;"></div></html>
