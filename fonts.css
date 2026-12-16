@@ -372,3 +372,8 @@
   @page { margin: 0 14mm 14mm !important; }
   body { padding: 14mm 0 0 !important; }
 }
+
+/* Avoid an extra blank print page from viewport-height layout. */
+@media print {
+  html, body, .bk-shell { min-height: 0 !important; height: auto !important; }
+}
