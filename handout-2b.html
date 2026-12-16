@@ -1641,7 +1641,7 @@ body.ov-present .ov-ctl:hover{opacity:1}
 
       '<h4>9. General</h4><p>This is the full agreement between the parties. Changes must be in writing and signed by both. This Agreement is governed by the laws of ' + blank(c.state, 'your state') + '.</p>' +
 
-      '<div class="sigs"><div><span>Agency</span><b>' + agency + '</b><i>Signature</i><i>Name</i><i>Date</i></div>' +
+      '<div class="sigs"><div><span>Agency</span><b>' + agency + '</b><i>Signature</i><i>' + (s.yourName && s.yourName.trim() ? e(s.yourName.trim()) : 'Name') + '</i><i>Date</i></div>' +
 
       '<div><span>Client</span><b>' + (c.biz ? e(c.biz) : '&nbsp;') + '</b><i>Signature</i><i>' + (c.contact ? e(c.contact) : 'Name') + '</i><i>Date</i></div></div>' +
 
