@@ -366,3 +366,9 @@
   body { margin: 0 !important; padding: 14mm !important;
     -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 }
+
+/* Keep the browser page and date footer while hiding the top header. */
+@media print {
+  @page { margin: 0 14mm 14mm !important; }
+  body { padding: 14mm 0 0 !important; }
+}
