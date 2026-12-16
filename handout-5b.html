@@ -1581,13 +1581,13 @@ body.ov-present .ov-ctl:hover{opacity:1}
 
       '<p><b>Live in ' + e(s.liveWeeks) + ' weeks.</b> You see it before it goes live, and nothing launches until you say so.</p>' +
 
-      (p.sample ? '<div class="sample"><b>See your new site</b><a href="' + e(url(p.sample)) + '">' + e(p.sample) + '</a></div>' : '') +
+      (p.sample ? '<div class="sample"><b><a style="color:inherit;text-decoration:underline" href="' + e(url(p.sample)) + '">See your new site</a></b><a href="' + e(url(p.sample)) + '">' + e(p.sample) + '</a></div>' : '') +
 
       '<h4>Your investment</h4><div class="invest"><div><b>' + m(s.webPrice) + '</b><span>one time</span></div><div class="or">or</div><div><b>' + m(s.planMonthly) + '/mo</b><span>for ' + e(s.planMonths) + ' months</span></div></div>' +
 
       '<p>Free hosting for the first year. No setup fee.</p>' +
 
-      '<div class="cta"><b>Ready to get started?</b>' + (p.checkout ? '<a href="' + e(url(p.checkout)) + '">' + e(p.checkout) + '</a>' : '<span class="fill">your checkout link</span>') + '</div>' +
+      '<div class="cta"><b>' + (p.checkout ? '<a style="color:inherit;text-decoration:underline" href="' + e(url(p.checkout)) + '">Ready to get started?</a>' : 'Ready to get started?') + '</b>' + (p.checkout ? '<a href="' + e(url(p.checkout)) + '">' + e(p.checkout) + '</a>' : '<span class="fill">your checkout link</span>') + '</div>' +
 
       (AT.contactLine() ? '<footer class="d-foot"><span>Questions? Reach out anytime.</span><b>' + AT.contactLine() + '</b></footer>' : '');
 
